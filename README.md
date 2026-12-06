@@ -133,7 +133,7 @@ las pruebas unitarias sigue activo.
 
 Las 6 pruebas (`cypress/e2e/`) cubren los flujos principales:
 
-- `home.cy.js`: carga del catálogo REST — spinner, título y las 6 tarjetas de
+- `home.cy.js`: carga del catálogo REST — título y las 6 tarjetas de
   destino, junto a los enlaces del navbar.
 - `destino.cy.js`: navegación a París con sus vuelos, alternancia entre las
   pestañas Vuelos/Hoteles sin nueva carga (datos en caché) y estado vacío de
